@@ -1,0 +1,99 @@
+{
+ "entrapment": {
+  "assessable": true,
+  "assumptions": [
+   "Counts use rows assigned exclusively to bacterial or entrapment references after configured filters.",
+   "Distinct identities are counted separately within each assignment class. Overlap is reported; the denominator counts class-unit pairs, not unique identities across classes.",
+   "The observed entrapment fraction is descriptive, not a calibrated error estimate or proof of FDR control. Zero observed entrapments do not establish zero errors.",
+   "Reference composition ratios describe theoretical sequence counts, not identification opportunities; they are not used to scale observed counts.",
+   "Host, mixed, unknown and decoy assignments are excluded. Foreign-species controls depend on experimental design and do not establish exchangeability."
+  ],
+  "diagnostic": "counts_only",
+  "reference_composition": {
+   "digestion": {
+    "max_len": 30,
+    "min_len": 7,
+    "missed": 1,
+    "rule": "K*,R*"
+   },
+   "peptide_basis": {
+    "n_bacterial_peptides": 57,
+    "n_entrapment_peptides": 60,
+    "n_entrapment_peptides_identical_to_targets": 0,
+    "r": 1.0526315789473684
+   },
+   "protein_record_basis": {
+    "n_bacterial_records": 9,
+    "n_entrapment_records": 9,
+    "r": 1.0
+   }
+  }
+ },
+ "filters": {
+  "decoy_rows_removed": 9,
+  "q_pg_run_max": 0.01,
+  "q_precursor_max": 0.01,
+  "rows_in": 494,
+  "rows_out": 476
+ },
+ "n_blank_runs": 2,
+ "n_metadata_runs": 13,
+ "n_runs_in_report": 12,
+ "notes": [
+  "report: format: diann",
+  "report: 9 decoy rows present; they are EXCLUDED from target/entrapment counts",
+  "1 metadata run(s) have no rows in the report (treated as MISSING, not as zero): ['SYN_S11_NOT_ACQUIRED']"
+ ],
+ "qc": {
+  "contaminant_flag_counts": {
+   "all": 4,
+   "none": 4,
+   "partial": 1
+  },
+  "contaminant_lists": {
+   "extended_reagent_list_v2": "2",
+   "salter2014_table1_v2": "2"
+  },
+  "n_measured_runs": 12,
+  "n_missing_acquisitions": 1,
+  "n_zero_bacterial_signal_runs": 1,
+  "synonym_table": "genus_synonyms_v2"
+ },
+ "specificity": {
+  "composition_counts": {
+   "bacterial_only": 6,
+   "bacterial_with_human_or_contaminant": 1,
+   "entrapment_only": 2
+  },
+  "database_relative_note": "Specificity is relative to the supplied references: absent from the screened human/contaminant FASTA files and unique within the supplied bacterial FASTA files. It is not universal taxonomic uniqueness.",
+  "evidence_class_counts": {
+   "entrapment_only": 2,
+   "mixed_with_human_or_contaminant": 1,
+   "multi_peptide_genus_resolved": 2,
+   "multi_peptide_taxonomically_ambiguous": 2,
+   "single_specific_peptide": 2
+  },
+  "n_bacterial_only_groups": 6,
+  "n_bacterial_only_groups_ge2_absent_peptides": 5,
+  "n_bacterial_only_groups_ge2_supporting_peptides": 4,
+  "n_engine_bacterial_peptides_absent_from_human_contaminant_in_bacterial_only_groups": 12,
+  "n_groups_with_bacterial_or_entrapment_member": 9,
+  "n_peptides_in_bacterial_only_groups": 13
+ },
+ "stats": {
+  "contrasts": [
+   "B_vs_A"
+  ],
+  "covariates": [
+   "depth"
+  ],
+  "n_feature_tests": 6,
+  "performed": true
+ },
+ "validation": {
+  "errors": [],
+  "skipped_by_user": false,
+  "status": "PASS",
+  "warnings": []
+ }
+}

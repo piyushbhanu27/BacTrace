@@ -1,0 +1,29 @@
+{
+ "list_id": "genus_synonyms_v2",
+ "version": "2",
+ "status": "CURRENT",
+ "supersedes": "genus_synonyms_v1",
+ "description": "Current genus name -> genus name used in a contaminant list. Synonyms with apply_by_default=false are recorded but not applied unless enabled in the config. In both entries only part of the old genus was reclassified; the old genus name remains valid for its other species. Changes from genus_synonyms_v1: the optional entries (apply_by_default=false) Agrobacterium -> Rhizobium (relation not supported: LPSN and NCBI Taxonomy keep both genera, and the direction of the entry was doubtful) and Sinorhizobium -> Ensifer (direction reversed: per LPSN Ensifer is the correct name and Sinorhizobium its heterotypic synonym; neither genus is in extended_reagent_list_v2) were removed. The two entries applied by default are unchanged in effect. genus_synonyms_v1 is kept unchanged so that earlier results can be reproduced.",
+ "removed_from_previous_version": [
+  "Agrobacterium -> Rhizobium",
+  "Sinorhizobium -> Ensifer"
+ ],
+ "synonyms": [
+  {
+   "current": "Methylorubrum",
+   "listed_as": "Methylobacterium",
+   "relation": "Part of Methylobacterium (the M. extorquens group) was reclassified into Methylorubrum by Green & Ardley 2018 (Int J Syst Evol Microbiol 68:2727-2748, doi:10.1099/ijsem.0.002856); accepted by LPSN and NCBI Taxonomy; GTDB places some Methylorubrum-labelled genomes in Methylobacterium. Methylobacterium remains a valid genus.",
+   "sources": "LPSN genus page Methylorubrum; NCBI Taxonomy TaxID 2282523 (citation as given by LPSN; the paper was not opened)",
+   "apply_by_default": true,
+   "flag_label": "salter2014_synonym"
+  },
+  {
+   "current": "Cutibacterium",
+   "listed_as": "Propionibacterium",
+   "relation": "Cutaneous Propionibacterium species were reclassified into Cutibacterium by Scholz & Kilian 2016 (Int J Syst Evol Microbiol 66:4422-4432, doi:10.1099/ijsem.0.001367); accepted by LPSN, NCBI Taxonomy and GTDB. Propionibacterium remains a valid genus.",
+   "sources": "LPSN genus page Cutibacterium; NCBI Taxonomy TaxID 1912216 (citation as given by LPSN; the paper was not opened)",
+   "apply_by_default": true,
+   "flag_label": "salter2014_synonym"
+  }
+ ]
+}

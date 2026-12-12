@@ -1,0 +1,103 @@
+{
+ "errors": [],
+ "fasta": [
+  {
+   "db_kind": "not_applicable",
+   "duplicate_accessions": [],
+   "lines_before_first_header": 0,
+   "n_control_chars_removed": 0,
+   "n_distinct_sequences": 10,
+   "n_duplicate_accessions": 0,
+   "n_duplicate_sequence_records": 0,
+   "n_empty": 0,
+   "n_empty_headers": 0,
+   "n_headers_behind_control_chars": 0,
+   "n_invalid_character_records": 0,
+   "n_nonstandard": 0,
+   "n_records": 10,
+   "n_with_control_chars": 0,
+   "path": "data/human.fasta",
+   "role": "human"
+  },
+  {
+   "db_kind": "not_applicable",
+   "duplicate_accessions": [],
+   "lines_before_first_header": 0,
+   "n_control_chars_removed": 0,
+   "n_distinct_sequences": 1,
+   "n_duplicate_accessions": 0,
+   "n_duplicate_sequence_records": 0,
+   "n_empty": 0,
+   "n_empty_headers": 0,
+   "n_headers_behind_control_chars": 0,
+   "n_invalid_character_records": 0,
+   "n_nonstandard": 0,
+   "n_records": 1,
+   "n_with_control_chars": 0,
+   "path": "data/contaminants.fasta",
+   "role": "contaminant"
+  },
+  {
+   "db_kind": "discovery",
+   "duplicate_accessions": [],
+   "lines_before_first_header": 0,
+   "n_control_chars_removed": 0,
+   "n_distinct_sequences": 9,
+   "n_duplicate_accessions": 0,
+   "n_duplicate_sequence_records": 0,
+   "n_empty": 0,
+   "n_empty_headers": 0,
+   "n_headers_behind_control_chars": 0,
+   "n_invalid_character_records": 0,
+   "n_nonstandard": 0,
+   "n_records": 9,
+   "n_with_control_chars": 0,
+   "path": "data/bacteria.fasta",
+   "role": "bacterial"
+  },
+  {
+   "db_kind": "not_applicable",
+   "duplicate_accessions": [],
+   "lines_before_first_header": 0,
+   "n_control_chars_removed": 0,
+   "n_distinct_sequences": 9,
+   "n_duplicate_accessions": 0,
+   "n_duplicate_sequence_records": 0,
+   "n_empty": 0,
+   "n_empty_headers": 0,
+   "n_headers_behind_control_chars": 0,
+   "n_invalid_character_records": 0,
+   "n_nonstandard": 0,
+   "n_records": 9,
+   "n_with_control_chars": 0,
+   "path": "data/entrapment.fasta",
+   "role": "entrapment"
+  }
+ ],
+ "metadata": {
+  "blanks": 2,
+  "groups": [
+   "A",
+   "B"
+  ],
+  "notes": [
+   "1 metadata run(s) have no rows in the report (treated as MISSING, not as zero): ['SYN_S11_NOT_ACQUIRED']"
+  ],
+  "runs": 13
+ },
+ "report": {
+  "decoy_rows": 9,
+  "notes": [
+   "format: diann",
+   "9 decoy rows present; they are EXCLUDED from target/entrapment counts"
+  ],
+  "path": "data/report.tsv",
+  "peptides": 50,
+  "protein_groups": 20,
+  "rows": 494,
+  "runs": 12
+ },
+ "skipped_by_user": false,
+ "status": "PASS",
+ "warnings": []
+}

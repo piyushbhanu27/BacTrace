@@ -1,0 +1,22 @@
+{
+ "list_id": "extended_reagent_list_v1",
+ "label": "extended_reagent_list",
+ "version": "1",
+ "status": "CURRENT (literature support for Herminiimonas, Shinella, Aminobacter, Ensifer to be checked by the user)",
+ "citation": "Assembled from several kitome/contamination reports; per-genus literature support must be checked by the user (see docs/contaminant_lists.md)",
+ "description": "Additional frequently reported reagent/environment-associated genera, flagged separately from Salter 2014.",
+ "genera": [
+  "Achromobacter",
+  "Agrobacterium",
+  "Aminobacter",
+  "Bosea",
+  "Caulobacter",
+  "Ensifer",
+  "Herminiimonas",
+  "Microbacterium",
+  "Pelomonas",
+  "Shinella",
+  "Sinorhizobium",
+  "Sphingobacterium"
+ ]
+}

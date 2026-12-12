@@ -1,0 +1,7 @@
+outcome	predictor	n_runs	spearman_rho	p_value	interpretation_flag	median_value
+bacterial_signal_fraction	acq_order	10	0.866667	0.00117354	association_with_acquisition_order	NA
+bacterial_signal_fraction	n_precursors	10	0.794236	0.00606716	association_with_proteome_depth	NA
+n_bacterial_groups	acq_order	10	0.359573	0.307485		NA
+n_bacterial_groups	n_precursors	10	0.869048	0.0010952	association_with_proteome_depth	NA
+bacterial_signal_fraction	block=b1 median	6	NA	NA		0.00152517
+bacterial_signal_fraction	block=b2 median	4	NA	NA		0.00239948

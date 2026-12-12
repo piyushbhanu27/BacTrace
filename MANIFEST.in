@@ -1,0 +1,24 @@
+# Source-distribution contents: enough to run the test suite and the synthetic example from the sdist.
+include LICENSE
+include README.md
+include CHANGELOG.md
+include CITATION.cff
+include CONTRIBUTING.md
+include requirements-lock-py310.txt
+include requirements-lock-py312.txt
+graft src
+graft tests
+graft docs
+graft examples
+
+# Never ship build products, version-control data or caches.
+prune build
+prune dist
+prune .git
+prune .github
+prune release_metadata
+global-exclude __pycache__
+global-exclude *.py[cod]
+global-exclude .pytest_cache
+global-exclude *.egg-info
+global-exclude .DS_Store

@@ -1,0 +1,17 @@
+protein_group	peptide	engine_bacterial_only	exact_human_or_contaminant	one_substitution_from_human_or_contaminant	supporting	n_protein_groups_in_report	specificity_class	bacterial_genera
+BAC_ESCH1	DGCCFTHK	True	False	False	True	1	bacterial_single_genus	Escherichia
+BAC_ESCH1	GIYPAVDPLDSTSR	True	True	False	False	1	exact_human_match	Escherichia
+BAC_FAKEO1	AQFNLYLNGQHYK	True	False	False	True	1	bacterial_single_genus	Fakeobacter
+BAC_FAKEO1	MWAFMYYATK	True	False	False	True	1	bacterial_single_genus	Fakeobacter
+BAC_MEGA1	GFWMIVAYMAWK	True	False	False	True	1	bacterial_single_genus	Megasphaera
+BAC_MEGA1	LGPYTMDR	True	False	True	False	1	one_substitution_from_human	Megasphaera
+BAC_MIX1;SYNH000	HNCACAFK	False	False	False	False	1	bacterial_single_genus	Variovorax
+BAC_RALS1	CDLACFTSK	True	False	False	True	1	bacterial_single_genus	Ralstonia
+BAC_RALS1	DDFWYNGNMK	True	False	False	True	1	bacterial_multi_genus	Ralstonia|Variovorax
+BAC_SPHI1;BAC_FAKEO2	HDAVIITK	True	False	False	True	1	bacterial_multi_genus	Fakeobacter|Sphingomonas
+BAC_SPHI1;BAC_FAKEO2	NNNQQFEQTHSK	True	False	False	True	1	bacterial_multi_genus	Fakeobacter|Sphingomonas
+BAC_VARIO1	AVNVNLTYWK	True	False	False	True	1	bacterial_single_genus	Variovorax
+BAC_VARIO1	DLTQTGTK	True	False	False	True	1	bacterial_single_genus	Variovorax
+BAC_VARIO1	HIVVETECK	True	False	False	True	1	bacterial_single_genus	Variovorax
+ENTRAP_1_BAC_FAKEO1	FYYMWTAMAK	False	False	False	False	1	not_found_in_bacterial_reference	
+ENTRAP_1_BAC_VARIO1	NLAVTYNVWK	False	False	False	False	1	not_found_in_bacterial_reference	

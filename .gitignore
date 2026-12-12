@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.venv/
+out/
+*_out/
+# outputs of the examples (only the committed expected_output/ and data/ are tracked)
+examples/synthetic/*/
+!examples/synthetic/data/
+!examples/synthetic/expected_output/
+examples/public_demo_pxd055981/downloads/
+examples/public_demo_pxd055981/subset/
+examples/public_demo_pxd055981/out_*/

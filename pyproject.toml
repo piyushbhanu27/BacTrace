@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+# BacTrace 1.0.0.
+name = "bactrace"
+version = "1.0.0"
+description = "Downstream evidence assessment of bacterial-assigned protein identifications in human-dominated proteomic search outputs (DIA-NN, Spectronaut)"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+authors = [{name = "Piyush Bhanu"}]
+keywords = ["proteomics", "metaproteomics", "entrapment count diagnostics", "peptide specificity", "contamination", "DIA-NN", "Spectronaut"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Operating System :: POSIX :: Linux",
+  "Topic :: Scientific/Engineering :: Bio-Informatics",
+]
+dependencies = [
+  "numpy>=1.23",
+  "pandas>=1.5",
+  "scipy>=1.9",
+  "pyarrow>=10",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.scripts]
+bactrace = "bactrace.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+bactrace = ["data/*.json", "data/contaminant_genera/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

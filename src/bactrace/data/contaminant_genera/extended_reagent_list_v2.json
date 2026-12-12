@@ -1,0 +1,79 @@
+{
+ "list_id": "extended_reagent_list_v2",
+ "label": "extended_reagent_list",
+ "version": "2",
+ "status": "CURRENT",
+ "supersedes": "extended_reagent_list_v1",
+ "citation": "Per-genus sources in genus_sources. Salter SJ, Cox MJ, Turek EM, et al. BMC Biol. 2014;12:87. doi:10.1186/s12915-014-0087-z; Weyrich LS, Farrer AG, Eisenhofer R, et al. Mol Ecol Resour. 2019;19(4):982-996. doi:10.1111/1755-0998.13011; Glassing A, Dowd SE, Galandiuk S, Davis B, Chiodini RJ. Gut Pathog. 2016;8:24. doi:10.1186/s13099-016-0103-7; Olomu IN, Pena-Cortes LC, Long RA, et al. BMC Microbiol. 2020;20:157. doi:10.1186/s12866-020-01839-y",
+ "description": "Genera reported as reagent/kit contaminants, flagged separately from Salter 2014 Table 1. Listing means the genus has been reported as a reagent or kit contaminant in the cited source; it does not show that a given detection is contamination. Changes from extended_reagent_list_v1: Agrobacterium, Ensifer, Herminiimonas, Shinella and Sinorhizobium were removed because no literature source reporting them as reagent/kit contaminants could be established (literature check of 2026-12-08, see docs/contaminant_lists.md); a per-genus source is given for every retained genus. The retained genera are unchanged. Bosea, Caulobacter, Microbacterium and Pelomonas are also in salter2014_table1_v2, which is matched first in the default configuration. extended_reagent_list_v1 is kept unchanged so that earlier results can be reproduced.",
+ "removed_from_previous_version": [
+  "Agrobacterium",
+  "Ensifer",
+  "Herminiimonas",
+  "Shinella",
+  "Sinorhizobium"
+ ],
+ "genus_sources": {
+  "Achromobacter": {
+   "sources": [
+    "Salter SJ, Cox MJ, Turek EM, et al. BMC Biol. 2014;12:87. doi:10.1186/s12915-014-0087-z",
+    "Weyrich LS, Farrer AG, Eisenhofer R, et al. Mol Ecol Resour. 2019;19(4):982-996. doi:10.1111/1755-0998.13011"
+   ],
+   "location": "Salter et al. 2014, Results text on extraction-kit contamination (not Table 1); Weyrich et al. 2019, Table 1 and Discussion section 4.4",
+   "verification": "source read on 2026-12-08 through a web-fetch tool that summarises the page (PMC full text); the table/text location has not yet been checked by eye against the published article"
+  },
+  "Aminobacter": {
+   "sources": [
+    "Salter SJ, Cox MJ, Turek EM, et al. BMC Biol. 2014;12:87. doi:10.1186/s12915-014-0087-z"
+   ],
+   "location": "Salter et al. 2014, Results text on extraction-kit contamination (not Table 1)",
+   "verification": "source read on 2026-12-08 through a web-fetch tool that summarises the page (PMC full text); the table/text location has not yet been checked by eye against the published article"
+  },
+  "Bosea": {
+   "sources": [
+    "Salter SJ, Cox MJ, Turek EM, et al. BMC Biol. 2014;12:87. doi:10.1186/s12915-014-0087-z"
+   ],
+   "location": "Salter et al. 2014, Table 1 (also in salter2014_table1_v2)",
+   "verification": "source read on 2026-12-08 through a web-fetch tool that summarises the page (PMC full text); the table/text location has not yet been checked by eye against the published article"
+  },
+  "Caulobacter": {
+   "sources": [
+    "Salter SJ, Cox MJ, Turek EM, et al. BMC Biol. 2014;12:87. doi:10.1186/s12915-014-0087-z",
+    "Olomu IN, Pena-Cortes LC, Long RA, et al. BMC Microbiol. 2020;20:157. doi:10.1186/s12866-020-01839-y"
+   ],
+   "location": "Salter et al. 2014, Table 1 (also in salter2014_table1_v2); Olomu et al. 2020, Results",
+   "verification": "source read on 2026-12-08 through a web-fetch tool that summarises the page (PMC full text); the table/text location has not yet been checked by eye against the published article"
+  },
+  "Microbacterium": {
+   "sources": [
+    "Salter SJ, Cox MJ, Turek EM, et al. BMC Biol. 2014;12:87. doi:10.1186/s12915-014-0087-z"
+   ],
+   "location": "Salter et al. 2014, Table 1 (also in salter2014_table1_v2)",
+   "verification": "source read on 2026-12-08 through a web-fetch tool that summarises the page (PMC full text); the table/text location has not yet been checked by eye against the published article"
+  },
+  "Pelomonas": {
+   "sources": [
+    "Salter SJ, Cox MJ, Turek EM, et al. BMC Biol. 2014;12:87. doi:10.1186/s12915-014-0087-z",
+    "Glassing A, Dowd SE, Galandiuk S, Davis B, Chiodini RJ. Gut Pathog. 2016;8:24. doi:10.1186/s13099-016-0103-7"
+   ],
+   "location": "Salter et al. 2014, Table 1 (also in salter2014_table1_v2); Glassing et al. 2016, Table 1 (PAXgene blood kit)",
+   "verification": "source read on 2026-12-08 through a web-fetch tool that summarises the page (PMC full text); the table/text location has not yet been checked by eye against the published article"
+  },
+  "Sphingobacterium": {
+   "sources": [
+    "Glassing A, Dowd SE, Galandiuk S, Davis B, Chiodini RJ. Gut Pathog. 2016;8:24. doi:10.1186/s13099-016-0103-7"
+   ],
+   "location": "Glassing et al. 2016, Table 2 (MoBio PowerSoil kit; reported as lot-dependent)",
+   "verification": "source read on 2026-12-08 through a web-fetch tool that summarises the page (PMC full text); the table/text location has not yet been checked by eye against the published article"
+  }
+ },
+ "genera": [
+  "Achromobacter",
+  "Aminobacter",
+  "Bosea",
+  "Caulobacter",
+  "Microbacterium",
+  "Pelomonas",
+  "Sphingobacterium"
+ ]
+}

@@ -1,0 +1,4 @@
+set	level	n_bacterial_target	n_entrapment	denominator	n_conflicting_units	n_missing_identity_rows	n_excluded_assignment_rows	observed_entrapment_fraction
+as filtered (configured q thresholds)	precursor_run	115	2	117	0	0	359	0.017094
+as filtered (configured q thresholds)	peptide	13	2	15	0	0	359	0.133333
+as filtered (configured q thresholds)	protein_group	6	2	8	0	0	359	0.25

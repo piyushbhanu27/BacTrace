@@ -1,0 +1,36 @@
+{
+ "list_id": "genus_synonyms_v1",
+ "version": "1",
+ "status": "CURRENT",
+ "description": "Current genus name -> genus name used in a contaminant list. Synonyms with apply_by_default=false are recorded but not applied unless enabled in the config.",
+ "synonyms": [
+  {
+   "current": "Methylorubrum",
+   "listed_as": "Methylobacterium",
+   "relation": "reclassified from Methylobacterium (Green & Ardley 2018)",
+   "apply_by_default": true,
+   "flag_label": "salter2014_synonym"
+  },
+  {
+   "current": "Cutibacterium",
+   "listed_as": "Propionibacterium",
+   "relation": "reclassified from Propionibacterium (Scholz & Kilian 2016)",
+   "apply_by_default": true,
+   "flag_label": "salter2014_synonym"
+  },
+  {
+   "current": "Agrobacterium",
+   "listed_as": "Rhizobium",
+   "relation": "proposed synonymy, contested; not in Salter 2014",
+   "apply_by_default": false,
+   "flag_label": "salter2014_synonym"
+  },
+  {
+   "current": "Sinorhizobium",
+   "listed_as": "Ensifer",
+   "relation": "heterotypic synonym",
+   "apply_by_default": false,
+   "flag_label": "extended_reagent_list"
+  }
+ ]
+}

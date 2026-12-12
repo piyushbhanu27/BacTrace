@@ -1,0 +1,13 @@
+run	level	n_bacterial_target	n_entrapment	denominator	n_conflicting_units	n_missing_identity_rows	n_excluded_assignment_rows	observed_entrapment_fraction
+SYN_BLANK1	precursor (within run)	1	0	1	0	0	10	0
+SYN_BLANK2	precursor (within run)	1	0	1	0	0	10	0
+SYN_S01	precursor (within run)	13	0	13	0	0	34	0
+SYN_S02	precursor (within run)	13	0	13	0	0	34	0
+SYN_S03	precursor (within run)	0	0	0	0	0	33	NA
+SYN_S04	precursor (within run)	11	0	11	0	0	34	0
+SYN_S05	precursor (within run)	11	0	11	0	0	34	0
+SYN_S06	precursor (within run)	13	0	13	0	0	34	0
+SYN_S07	precursor (within run)	13	0	13	0	0	34	0
+SYN_S08	precursor (within run)	13	1	14	0	0	34	0.0714286
+SYN_S09	precursor (within run)	13	1	14	0	0	34	0.0714286
+SYN_S10	precursor (within run)	13	0	13	0	0	34	0

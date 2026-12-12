@@ -1,0 +1,73 @@
+{
+ "config_version": 2,
+ "_doc": "BacTrace configuration schema 2. Override supported settings via --config FILE. Entrapment counts only.",
+ "reference": {
+  "header_role_rules": [
+   {
+    "pattern": "^(ENTRAP|ENTR_|entrapment)",
+    "role": "entrapment"
+   },
+   {
+    "pattern": "OS=Homo sapiens|OX=9606( |$)|_HUMAN( |$)|^HUMAN_",
+    "role": "human"
+   },
+   {
+    "pattern": "OS=crap|^CONT_|^cRAP|^contam|^Cont_",
+    "role": "contaminant"
+   }
+  ],
+  "auto_default_role": "bacterial",
+  "strict_fasta": false,
+  "digestion": {
+   "rule": "K*,R*",
+   "missed_cleavages": 1,
+   "min_length": 7,
+   "max_length": 30
+  }
+ },
+ "filters": {
+  "exclude_decoys": true,
+  "q_precursor_max": 0.01,
+  "q_precursor_global_max": null,
+  "q_pg_run_max": 0.01,
+  "q_pg_global_max": null
+ },
+ "specificity": {
+  "il_equivalent": true,
+  "one_substitution_screen": true,
+  "one_substitution_blocks_support": true,
+  "min_supporting_peptides_multi": 2,
+  "min_genus_specific_peptides_resolved": 2
+ },
+ "entrapment": {
+  "levels": [
+   "precursor_run",
+   "peptide",
+   "protein_group"
+  ]
+ },
+ "contamination": {
+  "lists": [
+   "salter2014_table1_v2",
+   "extended_reagent_list_v2"
+  ],
+  "synonyms": "genus_synonyms_v2",
+  "apply_all_synonyms": false
+ },
+ "stats": {
+  "enabled": true,
+  "group_column": "group",
+  "contrasts": "all_pairs",
+  "covariates": [
+   "depth"
+  ],
+  "signal_quantity_level": "precursor",
+  "depth_measure": "n_precursors",
+  "min_detected_per_group": 3,
+  "ci_level": 0.95,
+  "seed": 20261204
+ },
+ "report": {
+  "title": "bactrace analysis report"
+ }
+}

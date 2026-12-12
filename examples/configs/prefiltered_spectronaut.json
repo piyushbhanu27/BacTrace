@@ -1,0 +1,3 @@
+{"_doc": "Example: a Spectronaut report that the engine has already filtered (precursor and protein-group q <= 0.01). No further q filter is applied; the one-substitution screen is reported but does not remove support.",
+ "filters": {"q_precursor_max": null, "q_pg_run_max": null},
+ "specificity": {"one_substitution_blocks_support": false}}

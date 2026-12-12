@@ -1,0 +1,15 @@
+{
+ "_doc": "Historical RC1 reference numbers, kept unchanged: produced by bacprot-evidence 1.0.0rc1, the predecessor release candidate of this software (renamed BacTrace in 1.0.0rc2), with its default configuration on the PXD055981 subset, Linux, Python 3.12/3.13 with the RC1 locked dependency versions. They are not an original record of a BacTrace run. All eight values were reproduced with BacTrace at commit c9368fdb483c742e460ae18062792db39d2abeb9 (version string 1.0.0rc2); the 1.0.0 release differs from that commit only by the changes listed in docs/release_provenance.md (see README.md). A_reference_peptide_ratio is the theoretical reference peptide ratio (reference composition only; it scales nothing). The design ground truth: E. coli ~0.1 x human load in every sample; yeast absent from the '-A' samples. A_yeast_only_groups_in_yeast_free_runs (83) counts protein groups whose evidence class is entrapment_only (label composition of the protein-group table); A_yeast_only_peptides_in_yeast_free_runs (85) is the peptide-level entrapment count of entrapment_summary.tsv (exclusive assignment); the protein-group level of the same table gives 68.",
+ "A_ecoli_bacterial_only_groups": 385,
+ "A_ecoli_groups_ge2_supporting_peptides": 245,
+ "A_yeast_only_groups_in_yeast_free_runs": 83,
+ "A_yeast_only_peptides_in_yeast_free_runs": 85,
+ "A_reference_peptide_ratio": 2.338,
+ "historical_alias": {
+  "_doc": "Old key name of A_reference_peptide_ratio in the RC1 vocabulary of the removed scaled estimator. Same value; not read by check_demo.py as an independent reference.",
+  "A_effective_r": 2.338
+ },
+ "B_ecoli_bacterial_only_groups": 402,
+ "B_ecoli_groups_flagged_contaminant_listed_genus": 402,
+ "B_log2_ecoli_fraction_median_diff_yeast_present_vs_absent": -0.404
+}

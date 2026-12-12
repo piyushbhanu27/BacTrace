@@ -1,0 +1,17 @@
+peptide	length	specificity_class	human_exact	human_exact_strict	human_exact_accessions	human_one_substitution	human_one_substitution_first	human_one_substitution_windows	human_one_substitution_accessions	contaminant_exact	contaminant_one_substitution	contaminant_exact_accessions	entrapment_exact	n_bacterial_records	n_bacterial_records_without_genus	n_bacterial_genera	bacterial_genera	n_bacterial_species	bacterial_species	bacterial_db_kinds
+AQFNLYLNGQHYK	13	bacterial_single_genus	False	False		False				False	False		False	1	0	1	Fakeobacter	1	Fakeobacter synthetica	discovery
+AVNVNLTYWK	10	bacterial_single_genus	False	False		False				False	False		False	1	0	1	Variovorax	1	Variovorax synthetica	discovery
+CDLACFTSK	9	bacterial_single_genus	False	False		False				False	False		False	1	0	1	Ralstonia	1	Ralstonia synthetica	discovery
+DDFWYNGNMK	10	bacterial_multi_genus	False	False		False				False	False		False	2	0	2	Ralstonia|Variovorax	2	Ralstonia synthetica|Variovorax synthetica	discovery
+DGCCFTHK	8	bacterial_single_genus	False	False		False				False	False		False	1	0	1	Escherichia	1	Escherichia synthetica	discovery
+DLTQTGTK	8	bacterial_single_genus	False	False		False				False	False		False	1	0	1	Variovorax	1	Variovorax synthetica	discovery
+FYYMWTAMAK	10	not_found_in_bacterial_reference	False	False		False				False	False		True	0	0	0		0		
+GFWMIVAYMAWK	12	bacterial_single_genus	False	False		False				False	False		False	1	0	1	Megasphaera	1	Megasphaera synthetica	discovery
+GIYPAVDPLDSTSR	14	exact_human_match	True	False	SYNH000	False				False	False		False	1	0	1	Escherichia	1	Escherichia synthetica	discovery
+HDAVIITK	8	bacterial_multi_genus	False	False		False				False	False		False	2	0	2	Fakeobacter|Sphingomonas	2	Fakeobacter alterum|Sphingomonas synthetica	discovery
+HIVVETECK	9	bacterial_single_genus	False	False		False				False	False		False	1	0	1	Variovorax	1	Variovorax synthetica	discovery
+HNCACAFK	8	bacterial_single_genus	False	False		False				False	False		False	1	0	1	Variovorax	1	Variovorax synthetica	discovery
+LGPYTMDR	8	one_substitution_from_human	False	False		True	M6L	LGPYTLDR	SYNH001	False	False		False	1	0	1	Megasphaera	1	Megasphaera synthetica	discovery
+MWAFMYYATK	10	bacterial_single_genus	False	False		False				False	False		False	1	0	1	Fakeobacter	1	Fakeobacter synthetica	discovery
+NLAVTYNVWK	10	not_found_in_bacterial_reference	False	False		False				False	False		True	0	0	0		0		
+NNNQQFEQTHSK	12	bacterial_multi_genus	False	False		False				False	False		False	2	0	2	Fakeobacter|Sphingomonas	2	Fakeobacter alterum|Sphingomonas synthetica	discovery

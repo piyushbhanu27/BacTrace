@@ -1,0 +1,79 @@
+{
+ "command_line": [
+  "__main__.py",
+  "run",
+  "--report",
+  "data/report.tsv",
+  "--fasta",
+  "human:data/human.fasta",
+  "--fasta",
+  "contaminant:data/contaminants.fasta",
+  "--fasta",
+  "bacterial:discovery:data/bacteria.fasta",
+  "--fasta",
+  "entrapment:data/entrapment.fasta",
+  "--metadata",
+  "data/metadata.tsv",
+  "--out",
+  "/tmp/bactrace_synthetic_new"
+ ],
+ "config_sha256": "927cd73a6afa74077f23cc6e5c78f09a0a2bff3586aa36b6e2b701fab16db735",
+ "dependencies": {
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "pyarrow": "not installed",
+  "scipy": "1.17.0"
+ },
+ "finished_utc": "2026-12-06T20:09:43Z",
+ "inputs": {
+  "fasta_1": {
+   "basename": "human.fasta",
+   "bytes": 1371,
+   "path": "data/human.fasta",
+   "sha256": "31f6fc55d26455b3f5b4d907bc385506d55e7c494011d0879817a874ce7359d8"
+  },
+  "fasta_2": {
+   "basename": "contaminants.fasta",
+   "bytes": 92,
+   "path": "data/contaminants.fasta",
+   "sha256": "14236f79877f8ad529f24d3a314bb6cc1eae40b27da33c6acb13d885bd498f11"
+  },
+  "fasta_3": {
+   "basename": "bacteria.fasta",
+   "bytes": 832,
+   "path": "data/bacteria.fasta",
+   "sha256": "dc9f5842850fd770f2d75101ba3b7ce7448e413c5930df926b3d7afa75c175f3"
+  },
+  "fasta_4": {
+   "basename": "entrapment.fasta",
+   "bytes": 707,
+   "path": "data/entrapment.fasta",
+   "sha256": "1a10a8c208e8ff4cc56ea225142d6c3af56f135984d9191ad39c5fd747aadeff"
+  },
+  "metadata": {
+   "basename": "metadata.tsv",
+   "bytes": 367,
+   "path": "data/metadata.tsv",
+   "sha256": "ae9c24ff83cf56516022c6ed5aec5b06e7e0676083b0cc7929c280eb859ddc34"
+  },
+  "report": {
+   "basename": "report.tsv",
+   "bytes": 57660,
+   "path": "data/report.tsv",
+   "sha256": "7eaa8538375d37c0e0259f95edc7e7a9361f13402383c17fabdaad32339baee2"
+  }
+ },
+ "modules": [
+  "specificity",
+  "entrapment",
+  "qc",
+  "stats"
+ ],
+ "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+ "python": "3.13.5",
+ "skip_validation": false,
+ "software": "bactrace",
+ "started_utc": "2026-12-06T20:09:43Z",
+ "validation_status": "PASS",
+ "version": "1.0.0"
+}

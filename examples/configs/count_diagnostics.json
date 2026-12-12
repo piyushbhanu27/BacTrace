@@ -1,0 +1,11 @@
+{
+  "_doc": "Count diagnostics at all four supported aggregation levels. No scaling or adaptive selection.",
+  "entrapment": {
+    "levels": [
+      "precursor_run",
+      "precursor",
+      "peptide",
+      "protein_group"
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+# Exact package versions of the historical RC1 validated clean installation: Python 3.12.15, Linux x86_64, 2026-12-04.
+# For Python >= 3.12 only (numpy 2.5 requires Python 3.12). For Python 3.10/3.11 use requirements-lock-py310.txt.
+# Install: python -m pip install -r requirements-lock-py312.txt && python -m pip install .
+iniconfig==2.3.1
+numpy==2.5.5
+packaging==26.4
+pandas==3.1.2
+pluggy==1.7.0
+pyarrow==26.0.1
+Pygments==2.21.0
+pytest==9.2.0
+python-dateutil==4.0.0
+scipy==1.18.1
+tzdata==2026.6

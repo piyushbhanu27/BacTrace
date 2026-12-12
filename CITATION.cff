@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "BacTrace: evidence assessment of bacterial-assigned protein identifications in human-dominated proteomes"
+abstract: "BacTrace is a downstream command-line tool that assesses the evidence behind bacterial-assigned protein identifications in DIA-NN and Spectronaut search outputs from human-dominated samples. It reports database-relative peptide specificity, count-based entrapment diagnostics with explicit denominators, contamination-aware evidence flags, optional group statistics and a provenance manifest."
+version: 1.0.0
+license: MIT
+type: software
+authors:
+  - family-names: "Bhanu"
+    given-names: "Piyush"
+    affiliation: "University of Kansas Medical Center"
+keywords:
+  - proteomics
+  - metaproteomics
+  - entrapment count diagnostics
+  - peptide specificity
+  - contamination
+  - DIA-NN
+  - Spectronaut

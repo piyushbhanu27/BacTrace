@@ -1,0 +1,7 @@
+protein_group	n_blank_runs_detected	n_blank_runs	n_sample_runs_detected	max_blank_quantity	median_sample_quantity	blank_to_sample_ratio	detected_in_blank
+BAC_ESCH1	0	2	9	NA	1100	NA	False
+BAC_FAKEO1	0	2	7	NA	7000	NA	False
+BAC_MEGA1	0	2	9	NA	850	NA	False
+BAC_RALS1	0	2	9	NA	1500	NA	False
+BAC_SPHI1;BAC_FAKEO2	0	2	9	NA	1750	NA	False
+BAC_VARIO1	2	2	9	2500	13500	0.185185	True
